@@ -2,67 +2,67 @@
   "parscoders": {
     "url": "https://parscoders.com/project/only-available",
     "ok": true,
-    "raw_chars": 677060,
-    "kept_chars": 624903,
-    "gz_bytes": 57132,
-    "sha256_kept": "d5a0930938a2bbcd",
-    "captured_at": "2026-10-13T14:26:02+00:00"
+    "raw_chars": 670013,
+    "kept_chars": 618891,
+    "gz_bytes": 57602,
+    "sha256_kept": "d626c2b9e38e0e4f",
+    "captured_at": "2026-12-19T09:29:00+00:00"
   },
   "ponisha": {
     "url": "https://ponisha.ir/projects",
     "ok": false,
     "error": "خطای HTTP: Client error '404 Not Found' for url 'https://ponisha.ir/projects'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-    "captured_at": "2026-10-13T14:26:03+00:00"
+    "captured_at": "2026-12-19T09:29:01+00:00"
   },
   "karlancer": {
     "url": "https://www.karlancer.com/projects",
     "ok": false,
     "error": "خطای HTTP: Client error '404 Not Found' for url 'https://www.karlancer.com/projects'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-    "captured_at": "2026-10-13T14:26:05+00:00"
+    "captured_at": "2026-12-19T09:29:02+00:00"
   },
   "telegram-workarc": {
     "url": "https://t.me/s/workarc",
     "ok": true,
-    "raw_chars": 137221,
-    "kept_chars": 128903,
-    "gz_bytes": 19264,
-    "sha256_kept": "73314a61b4076550",
-    "captured_at": "2026-10-13T14:26:11+00:00"
+    "raw_chars": 138372,
+    "kept_chars": 130054,
+    "gz_bytes": 17970,
+    "sha256_kept": "224ffa327766efe3",
+    "captured_at": "2026-12-19T09:29:10+00:00"
   },
   "telegram-freelancer_projects": {
     "url": "https://t.me/s/freelancer_projects",
     "ok": true,
-    "raw_chars": 110857,
-    "kept_chars": 102539,
-    "gz_bytes": 10524,
-    "sha256_kept": "236b3c6354321e38",
-    "captured_at": "2026-10-13T14:26:19+00:00"
+    "raw_chars": 110855,
+    "kept_chars": 102537,
+    "gz_bytes": 10533,
+    "sha256_kept": "1d73791283bd85fe",
+    "captured_at": "2026-12-19T09:29:18+00:00"
   },
   "telegram-freelancer_sent": {
     "url": "https://t.me/s/freelancer_sent",
     "ok": true,
-    "raw_chars": 134066,
-    "kept_chars": 125748,
-    "gz_bytes": 17793,
-    "sha256_kept": "f36fdd7eec07d19a",
-    "captured_at": "2026-10-13T14:26:27+00:00"
+    "raw_chars": 134067,
+    "kept_chars": 125749,
+    "gz_bytes": 17800,
+    "sha256_kept": "195168b7161e9ba6",
+    "captured_at": "2026-12-19T09:29:26+00:00"
   },
   "telegram-iranfiverr": {
     "url": "https://t.me/s/iranfiverr",
     "ok": true,
-    "raw_chars": 142972,
-    "kept_chars": 134654,
-    "gz_bytes": 25718,
-    "sha256_kept": "cc7d917ecb9d3428",
-    "captured_at": "2026-10-13T14:26:36+00:00"
+    "raw_chars": 143249,
+    "kept_chars": 134931,
+    "gz_bytes": 25722,
+    "sha256_kept": "a8db3908c730695f",
+    "captured_at": "2026-12-19T09:29:35+00:00"
   },
   "project-only-available": {
     "url": "https://parscoders.com/project/only-available",
     "ok": true,
-    "raw_chars": 677080,
-    "kept_chars": 624903,
-    "gz_bytes": 57144,
-    "sha256_kept": "9e1da96bfdb3053c",
-    "captured_at": "2026-10-13T14:26:10+00:00"
+    "raw_chars": 670011,
+    "kept_chars": 618889,
+    "gz_bytes": 57612,
+    "sha256_kept": "8e770cfd104a8ce6",
+    "captured_at": "2026-12-19T09:29:09+00:00"
   }
 }
